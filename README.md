@@ -40,18 +40,7 @@ eski parşömen temalı, sakin ve dinlendirici bir atmosferle örüyorum.
 
 <br>
 
-<!-- Github İstatistikleri - Parşömen Renklerinde (Öneri 1, 9 & 10) -->
-### 🕯️ Günlüklerim ve İstatistikler
 
-
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YusufAlisan53&theme=transparent&background=F5EEDB&border=F5EEDB&stroke=4A3B32&ring=8E6B52&fire=8E6B52&currStreakNum=3C2F2F&sideNums=4A3B32&currStreakLabel=4A3B32&sideLabels=4A3B32&dates=4A3B32&hide_border=true&border_radius=10" alt="GitHub Streak" />
-</p>
-
-<br>
-
----
 
 ### 🕊️ Bana Ulaşın
 
