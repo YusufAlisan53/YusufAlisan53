@@ -20,7 +20,7 @@
 
 ---
 
-Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Web uygulamalarından bağımsız 2D/3D oyunlara, açık kaynak projelerden pratik araçlara kadar ilgimi çeken fikirleri hayata geçirmeyi seviyorum. Kod yazmadığım zamanlarda yazılım kültürü, teknoloji ve tasarım üzerine [Medium](https://medium.com/@y.alisan53) yazıları kaleme alıyorum.
+Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Web uygulamalarından bağımsız oyunlara, açık kaynak projelerden pratik araçlara kadar ilgimi çeken fikirleri hayata geçiriyorum. Kod yazmadığım zamanlarda teknoloji, modern çalışma hayatı ve toplum üzerine [Medium](https://medium.com/@y.alisan53) denemeleri yazıyorum (yeni başladım).
 
 <br>
 
