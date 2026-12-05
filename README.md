@@ -12,7 +12,6 @@
   <a href="https://www.linkedin.com/in/yusuf-talha-alisan/"><img src="https://img.shields.io/badge/in-LinkedIn-0F172A?style=for-the-badge&labelColor=0A66C2" alt="LinkedIn" /></a>
   <a href="https://medium.com/@y.alisan53"><img src="https://img.shields.io/badge/Medium-0F172A?style=for-the-badge&logo=medium&logoColor=white&labelColor=00AB6C" alt="Medium" /></a>
   <a href="https://x.com/benyudufbey"><img src="https://img.shields.io/badge/X-0F172A?style=for-the-badge&logo=x&logoColor=white&labelColor=18181B" alt="X" /></a>
-  <a href="https://www.instagram.com/yusuftalisan/"><img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F" alt="Instagram" /></a>
   <a href="https://mail.google.com/mail/?view=cm&to=y.alisan53@gmail.com"><img src="https://img.shields.io/badge/Gmail-0F172A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Gmail" /></a>
 </p>
 
