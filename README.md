@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="docs/profile-hero.svg" alt="Yusuf Talha Alişan — Bilgisayar Mühendisliği · Full-Stack · AI · Açık Kaynak" width="100%" />
+<img src="docs/profile-hero.svg" alt="Yusuf Talha Alişan — Bilgisayar Mühendisliği · Web · Oyunlar · Açık Kaynak" width="100%" />
 
 <br />
 
 <a href="https://github.com/YusufAlisan53">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=540&height=40&lines=Full-Stack+Web+%26+.NET+%2F+React+Mimarileri;Derin+%C3%96%C4%9Frenme%2C+T%C3%BCrk%C3%A7e+NLP+%26+G%C3%B6r%C3%BCnt%C3%BC+%C4%B0%C5%9Fleme;A%C3%A7%C4%B1k+Kaynak+Yerelle%C5%9Ftirme+%26+Geli%C5%9Ftirici+Ara%C3%A7lar%C4%B1" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=2600&pause=1100&color=38BDF8&center=true&vCenter=true&width=540&height=40&lines=Web+uygulamalar%C4%B1+%26+pratik+geli%C5%9Ftirici+ara%C3%A7lar%C4%B1.;Ba%C4%9F%C4%B1ms%C4%B1z+oyunlar+%26+a%C3%A7%C4%B1k+kaynak+T%C3%BCrk%C3%A7e+%C3%A7eviriler.;Yapay+zek%C3%A2+denemeleri+%26+Medium+yaz%C4%B1lar%C4%B1." alt="Typing Animation" />
 </a>
 
 <br />
@@ -18,77 +18,80 @@
 </p>
 
 <p>
-  <a href="#-hakkımda"><strong>Hakkımda</strong></a> &nbsp;·&nbsp;
-  <a href="#-öne-çıkan-projeler"><strong>Öne Çıkan Projeler</strong></a> &nbsp;·&nbsp;
-  <a href="#-teknoloji-yığını"><strong>Teknoloji Yığını</strong></a> &nbsp;·&nbsp;
+  <a href="#hakkimda"><strong>Hakkımda</strong></a> &nbsp;·&nbsp;
+  <a href="#projeler"><strong>Projeler</strong></a> &nbsp;·&nbsp;
+  <a href="#araclar"><strong>Araçlar</strong></a> &nbsp;·&nbsp;
   <a href="#istatistikler"><strong>İstatistikler</strong></a> &nbsp;·&nbsp;
-  <a href="#-katkı-yılanı"><strong>Katkı Yılanı</strong></a>
+  <a href="#katki-yilani"><strong>Katkı Yılanı</strong></a>
 </p>
 
 </div>
 
 <br />
 
+<a id="hakkimda"></a>
 ## 👋 Hakkımda
 
-Bilgisayar Mühendisliği öğrencisiyim. Gerçek problemlere odaklanan **uçtan uca web platformları**, **uygulamalı yapay zekâ / Türkçe NLP sistemleri**, **açık kaynak Türkçe oyun yerelleştirmeleri** ve günlük iş akışını hızlandıran **hafif geliştirici araçları** üretiyorum.
+Merhaba, Bilgisayar Mühendisliği öğrencisiyim. Web uygulamalarından bağımsız oyunlara, açık kaynak projelerden günlük işimi kolaylaştıran küçük araçlara kadar ilgimi çeken fikirleri kurcalamayı ve hayata geçirmeyi seviyorum.
 
-Kodun dışındaki zamanlarda teknoloji, yazılım kültürü, modern çalışma hayatı ve toplum üzerine **[Medium](https://medium.com/@y.alisan53)**'da yazılar kaleme alıyorum.
+Büyük laflar etmek ya da hangi dilleri bildiğimi yarıştırmak yerine, merak ettiğim konuları öğrenip elimden geldiğince temiz ve işe yarayan bir şeyler çıkarmaya çalışıyorum. Kod dışındaki zamanlarda teknoloji, çalışma kültürü ve toplum üzerine **[Medium](https://medium.com/@y.alisan53)**'da denemeler yazıyorum.
 
 <br />
 
-## 🚀 Öne Çıkan Projeler
+<a id="projeler"></a>
+## ✨ Üzerinde Çalıştığım Projeler
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏥 <a href="https://github.com/YusufAlisan53/MedSync">MedSync</a> &nbsp;·&nbsp; <a href="https://medsync-demo.netlify.app">🚀 Canlı Demo</a></h3>
-      <p>Çakışmasız akıllı slot motoru, atomik muayene/e-reçete transaction yönetimi ve <strong>KVKK AES-256-GCM</strong> güvenliğiyle tam ölçekli hastane bilgi platformu.</p>
-      <sub><code>.NET 10</code> · <code>SQL Server (16 BCNF Tablo)</code> · <code>React 19</code> · <code>TypeScript</code></sub>
+      <h3>🏥 <a href="https://github.com/YusufAlisan53/MedSync">MedSync</a> &nbsp;·&nbsp; <a href="https://medsync-demo.netlify.app">Canlı Demo ↗</a></h3>
+      <p>Çakışmaları önleyen randevu planlaması, muayene/reçete takibi ve KVKK uyumlu veri korumasıyla geliştirdiğim hastane randevu sistemi.</p>
+      <sub><code>.NET 10</code> · <code>SQL Server</code> · <code>React 19</code> · <code>TypeScript</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🗡️ <a href="https://github.com/YusufAlisan53/BotW-SavageWind-Turkce">BotW — Savage Wind %100 Türkçe</a></h3>
-      <p><strong>287.432 kelime · 1.060 dosya</strong> (Ana Oyun + 2 DLC) açık kaynak Türkçe yerelleştirme, özel <code>.NET 10 C#</code> derleyici (<code>BotwTr</code>) ve resmi <a href="https://github.com/Revivedx/SavageWindRecomp/pull/1396">PR #1396</a> Türkçe arayüz.</p>
-      <sub><code>C# / .NET 10</code> · <code>Yaz0/SARC/MSBT</code> · <code>PC 1.9.0 &amp; Switch 1.6.0</code></sub>
+      <h3>🗡️ <a href="https://github.com/YusufAlisan53/BotW-SavageWind-Turkce">BotW — Savage Wind Türkçe Yama</a></h3>
+      <p>Breath of the Wild (Ana Oyun + 2 DLC) için hazırladığım açık kaynak Türkçe çeviri yaması, özel paketleme aracı ve resmi arayüz çevirisi (<a href="https://github.com/Revivedx/SavageWindRecomp/pull/1396">PR #1396</a>).</p>
+      <sub><code>C# / .NET 10</code> · <code>Yaz0/SARC/MSBT</code> · <code>PC &amp; Switch</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🩻 <a href="https://github.com/YusufAlisan53/kemik-kirik-tespiti">Kemik Kırık Tespiti AI</a></h3>
-      <p>11.600+ röntgen görüntüsüyle ince ayarlı <strong>DenseNet121</strong> modeli: <strong>%98.29 doğruluk</strong>, <strong>0.9871 ROC-AUC</strong> ve kademeli 10 alt kırık türü tahmini.</p>
-      <sub><code>Python</code> · <code>TensorFlow / Keras</code> · <code>OpenCV CLAHE</code> · <code>Streamlit</code></sub>
+      <h3>🩻 <a href="https://github.com/YusufAlisan53/kemik-kirik-tespiti">Kemik Kırık Tespiti</a></h3>
+      <p>11.600'den fazla röntgen görüntüsüyle eğittiğim <strong>DenseNet121</strong> tabanlı kırık tespiti ve alt tür sınıflandırma uygulaması (%98.29 doğruluk).</p>
+      <sub><code>Python</code> · <code>TensorFlow / Keras</code> · <code>OpenCV</code> · <code>Streamlit</code></sub>
     </td>
     <td width="50%" valign="top">
       <h3>🔍 <a href="https://github.com/YusufAlisan53/Turkce-Ozel-isim-Tanima">Türkçe Özel İsim Tanıma (NER)</a></h3>
-      <p><strong>BERT Turkish WikiNER</strong> (19 ince kategori) + akıllı subword birleştirme ve <strong>TDK bağlamsal filtreleme motoru</strong> ile canlı varlık analizi.</p>
+      <p><strong>BERT Turkish WikiNER</strong> modeli ve TDK tabanlı bağlam filtresiyle Türkçe metinlerde özel isimleri yakalayan web uygulaması.</p>
       <sub><code>Python</code> · <code>PyTorch</code> · <code>HuggingFace BERT</code> · <code>Flask</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>〰️ <a href="https://github.com/YusufAlisan53/fourier-analiz">Fourier Analiz Simülatörü</a> &nbsp;·&nbsp; <a href="https://yusufalisan53.github.io/fourier-analiz/">🚀 Canlı Uygulama</a></h3>
-      <p>Sıfır kütüphaneyle tarayıcıda gerçek zamanlı <strong>Fourier serisi (N=1–50)</strong>, genlik <code>|X(f)|</code>, faz <code>∠X(f)</code> spektrumu ve özel <code>x(t)</code> formül motoru.</p>
-      <sub><code>Vanilla JS</code> · <code>HTML5 Canvas 2D</code> · <code>DSP</code> · <code>GitHub Pages</code></sub>
+      <h3>〰️ <a href="https://github.com/YusufAlisan53/fourier-analiz">Fourier Analiz Simülatörü</a> &nbsp;·&nbsp; <a href="https://yusufalisan53.github.io/fourier-analiz/">Canlı Dene ↗</a></h3>
+      <p>Harici kütüphane kullanmadan tarayıcıda gerçek zamanlı Fourier serisi, spektrum grafikleri ve özel <code>x(t)</code> fonksiyonları çizen interaktif araç.</p>
+      <sub><code>Vanilla JS</code> · <code>Canvas 2D</code> · <code>Sinyal İşleme</code> · <code>GitHub Pages</code></sub>
     </td>
     <td width="50%" valign="top">
       <h3>🪟 <a href="https://github.com/YusufAlisan53/catppuccin-win11-rice">Catppuccin Win11 Rice</a></h3>
-      <p><strong>~22.6 MB RAM · %0.04 CPU</strong> tüketimli Catppuccin Mocha masaüstü, glass Command Center, otomatik <strong>Oyun Modu</strong> ve tek tıkla geri alma.</p>
+      <p>Düşük kaynak tüketimli Catppuccin Mocha Windows 11 masaüstü düzeni, otomatik <strong>Oyun Modu</strong> ve tek tıkla geri alma scripti.</p>
       <sub><code>PowerShell</code> · <code>Windhawk</code> · <code>Rainmeter</code> · <code>Windows 11</code></sub>
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <sub>Ayrıca bkz: <a href="https://github.com/YusufAlisan53/CV_Olusturucu"><strong>📄 CV Oluşturucu</strong></a> — JSON'dan Jake's Resume tarzında tek sayfalık ATS uyumlu Word &amp; PDF üreten Python CLI aracı.</sub>
+  <sub>Ayrıca bkz: <a href="https://github.com/YusufAlisan53/CV_Olusturucu"><strong>📄 CV Oluşturucu</strong></a> — JSON dosyasından tek sayfalık, temiz Word ve PDF özgeçmiş çıkaran küçük bir Python aracı.</sub>
 </div>
 
 <br />
 
-## 🛠️ Teknoloji Yığını
+<a id="araclar"></a>
+## 🛠️ Kullandığım Araçlar
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,tailwind,vite,html,css,py,pytorch,tensorflow,flask,opencv,powershell,git,github,vscode&perline=9&theme=dark" alt="Teknoloji Yığını" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,tailwind,vite,html,css,py,pytorch,tensorflow,flask,opencv,powershell,git,github,vscode&perline=9&theme=dark" alt="Kullandığım Araçlar" />
   </a>
 </div>
 
@@ -116,6 +119,7 @@ Kodun dışındaki zamanlarda teknoloji, yazılım kültürü, modern çalışma
 
 <br />
 
+<a id="katki-yilani"></a>
 ## 🐍 Katkı Yılanı
 
 <div align="center">
@@ -129,5 +133,5 @@ Kodun dışındaki zamanlarda teknoloji, yazılım kültürü, modern çalışma
 <br />
 
 <div align="center">
-  <sub>Tutarlı mühendislik · Temiz tasarım · Açık kaynak katkıları — <strong>Yusuf Talha Alişan</strong></sub>
+  <sub>Merakla kurcalanan projeler, açık kaynak notları ve arada bir kahve — <strong>Yusuf Talha Alişan</strong></sub>
 </div>

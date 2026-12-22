@@ -108,14 +108,14 @@
     <g class="card-float">
       <rect x="856" y="42" width="360" height="60" rx="14" fill="#0f1d38" fill-opacity="0.82" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1"/>
       <circle cx="884" cy="72" r="6" fill="#34d399" class="live-dot"/>
-      <text x="902" y="68" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="13.5" font-weight="700">Üretim Odaklı Proje Portföyü</text>
-      <text x="902" y="87" fill="#bae6fd" fill-opacity="0.82" font-family="Segoe UI, Inter, sans-serif" font-size="11.5">7 Vitrin Repo  •  2 Canlı Web Demosu  •  Açık Kaynak</text>
+      <text x="902" y="68" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="13.5" font-weight="700">Projeler &amp; Denemeler</text>
+      <text x="902" y="87" fill="#bae6fd" fill-opacity="0.82" font-family="Segoe UI, Inter, sans-serif" font-size="11.5">Web  •  Yapay Zekâ  •  Oyun Çevirisi  •  Araçlar</text>
     </g>
 
     <rect x="856" y="218" width="360" height="60" rx="14" fill="#0f1d38" fill-opacity="0.82" stroke="#818cf8" stroke-opacity="0.28" stroke-width="1"/>
     <circle cx="884" cy="248" r="6" fill="#818cf8" class="node-2"/>
-    <text x="902" y="244" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="13.5" font-weight="700">Açık Kaynak &amp; Teknik Yazılar</text>
-    <text x="902" y="263" fill="#c7d2fe" fill-opacity="0.82" font-family="Segoe UI, Inter, sans-serif" font-size="11.5">Upstream PR Katkıları  •  Medium Denemeleri</text>
+    <text x="902" y="244" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="13.5" font-weight="700">Yazılar &amp; Açık Kaynak</text>
+    <text x="902" y="263" fill="#c7d2fe" fill-opacity="0.82" font-family="Segoe UI, Inter, sans-serif" font-size="11.5">Medium Denemeleri  •  Topluluk Katkıları</text>
 
     <!-- Brand Monogram Icon (YA) -->
     <g transform="translate(64, 56)">
@@ -128,27 +128,27 @@
       <tspan fill="#ffffff">Yusuf Talha </tspan><tspan fill="#38bdf8">Alişan</tspan>
     </text>
     <text x="158" y="125" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.4">
-      BİLGİSAYAR MÜHENDİSLİĞİ  •  FULL-STACK  •  AI  •  AÇIK KAYNAK
+      BİLGİSAYAR MÜHENDİSLİĞİ  •  WEB  •  OYUNLAR  •  AÇIK KAYNAK
     </text>
 
     <!-- Value Prop -->
     <text x="64" y="184" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="500">
-      Web platformları, derin öğrenme uygulamaları, pratik araçlar
+      Web uygulamaları, bağımsız oyunlar, yapay zekâ denemeleri
     </text>
     <text x="64" y="212" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="500">
-      ve açık kaynak Türkçe yerelleştirmeler geliştiriyorum.
+      ve işimi kolaylaştıran açık kaynak araçlarla uğraşıyorum.
     </text>
 
     <!-- Signature Pill Tags -->
     <g transform="translate(64, 244)">
-      <rect x="0" y="0" width="178" height="32" rx="16" fill="#6366f1" fill-opacity="0.18" stroke="#818cf8" stroke-opacity="0.46" stroke-width="1"/>
-      <text x="89" y="21" text-anchor="middle" fill="#e0e7ff" font-family="Segoe UI, Inter, sans-serif" font-size="12.5" font-weight="600">.NET 10 &amp; React TS</text>
+      <rect x="0" y="0" width="166" height="32" rx="16" fill="#6366f1" fill-opacity="0.18" stroke="#818cf8" stroke-opacity="0.46" stroke-width="1"/>
+      <text x="83" y="21" text-anchor="middle" fill="#e0e7ff" font-family="Segoe UI, Inter, sans-serif" font-size="12.5" font-weight="600">.NET &amp; React</text>
 
-      <rect x="192" y="0" width="174" height="32" rx="16" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.44" stroke-width="1"/>
-      <text x="279" y="21" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Inter, sans-serif" font-size="12.5" font-weight="600">Python · AI &amp; NLP</text>
+      <rect x="180" y="0" width="186" height="32" rx="16" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.44" stroke-width="1"/>
+      <text x="273" y="21" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Inter, sans-serif" font-size="12.5" font-weight="600">Python &amp; Yapay Zekâ</text>
 
-      <rect x="380" y="0" width="194" height="32" rx="16" fill="#14b8a6" fill-opacity="0.15" stroke="#2dd4bf" stroke-opacity="0.42" stroke-width="1"/>
-      <text x="477" y="21" text-anchor="middle" fill="#ccfbf1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5" font-weight="600">Açık Kaynak &amp; Araçlar</text>
+      <rect x="380" y="0" width="204" height="32" rx="16" fill="#14b8a6" fill-opacity="0.15" stroke="#2dd4bf" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="482" y="21" text-anchor="middle" fill="#ccfbf1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5" font-weight="600">Oyunlar &amp; Açık Kaynak</text>
     </g>
   </g>
 
