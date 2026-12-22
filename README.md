@@ -5,7 +5,7 @@
 <br />
 
 <a href="https://github.com/YusufAlisan53">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=42&lines=Full-Stack+Web+Platformlar%C4%B1+%26+.NET+%2F+React+Mimarileri;Derin+%C3%96%C4%9Frenme%2C+T%C3%BCrk%C3%A7e+NLP+%26+Radyografi+Analizi;A%C3%A7%C4%B1k+Kaynak+Yerelle%C5%9Ftirme%2C+CLI+Ara%C3%A7lar%C4%B1+%26+Oyun+Geli%C5%9Ftirme" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=540&height=40&lines=Full-Stack+Web+%26+.NET+%2F+React+Mimarileri;Derin+%C3%96%C4%9Frenme%2C+T%C3%BCrk%C3%A7e+NLP+%26+G%C3%B6r%C3%BCnt%C3%BC+%C4%B0%C5%9Fleme;A%C3%A7%C4%B1k+Kaynak+Yerelle%C5%9Ftirme+%26+Geli%C5%9Ftirici+Ara%C3%A7lar%C4%B1" alt="Typing Animation" />
 </a>
 
 <br />
@@ -97,10 +97,16 @@ Kodun dışındaki zamanlarda teknoloji, yazılım kültürü, modern çalışma
 <a id="istatistikler"></a>
 ## 📊 GitHub İstatistikleri
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YusufAlisan53&show_icons=true&locale=tr&bg_color=00000000&title_color=38bdf8&text_color=cbd5e1&icon_color=2dd4bf&hide_border=true&include_all_commits=true" height="175" alt="GitHub İstatistikleri" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YusufAlisan53&layout=compact&locale=tr&bg_color=00000000&title_color=38bdf8&text_color=cbd5e1&hide_border=true&langs_count=8" height="175" alt="En Çok Kullanılan Diller" />
-</div>
+<table>
+  <tr>
+    <td width="56%" align="center" valign="middle">
+      <img src="https://github-readme-stats.vercel.app/api?username=YusufAlisan53&show_icons=true&locale=tr&bg_color=00000000&title_color=38bdf8&text_color=cbd5e1&icon_color=2dd4bf&hide_border=true" width="100%" alt="GitHub İstatistikleri" />
+    </td>
+    <td width="44%" align="center" valign="middle">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YusufAlisan53&layout=compact&locale=tr&bg_color=00000000&title_color=38bdf8&text_color=cbd5e1&hide_border=true&langs_count=8" width="100%" alt="En Çok Kullanılan Diller" />
+    </td>
+  </tr>
+</table>
 
 <br />
 
